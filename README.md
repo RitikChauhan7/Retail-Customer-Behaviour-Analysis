@@ -1,4 +1,4 @@
-# Retail Customer Behaviour Analysis
+# Retail Customer Shopping Behaviour Analysis
 
 An end-to-end Data Analytics project that analyzes customer purchasing behavior, spending patterns, product preferences, and customer demographics using Python, SQL Server, and Power BI.
 
